@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Dashboard</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script
+      src="https://kit.fontawesome.com/a0b5b0f1de.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar">
+        <div class="logo-section">
+          <h2>Dashboard</h2>
+        </div>
+        <nav class="nav-menu">
+          <a href="#" class="nav-item active" data-category="all">
+            <span class="nav-icon"><i class="fa-solid fa-grip"></i></span>
+            <span>All Products</span>
+          </a>
+          <a href="#" class="nav-item" data-category="electronics">
+            <span class="nav-icon"><i class="fa-solid fa-display"></i></span>
+            <span>Electronics</span>
+          </a>
+          <a href="#" class="nav-item" data-category="men's clothing">
+            <span class="nav-icon"><i class="fa-solid fa-shirt"></i></span>
+            <span>Men's Clothing</span>
+          </a>
+          <a href="#" class="nav-item" data-category="women's clothing">
+            <span class="nav-icon"
+              ><i class="fa-solid fa-person-dress"></i
+            ></span>
+            <span>Women's Clothing</span>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Header with Search -->
+        <header class="header">
+          <div class="header-top">
+            <h1>Product Dashboard</h1>
+            <div class="header-actions">
+              <button class="btn-menu" id="menu-toggle">☰</button>
+            </div>
+          </div>
+          <div class="search-container">
+            <input
+              type="text"
+              id="search-input"
+              class="search-bar"
+              placeholder="Search products by name, category, or price..."
+              autocomplete="off"
+            />
+            <span class="search-icon"
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></span>
+          </div>
+        </header>
+
+        <!-- Products Grid -->
+        <section class="products-section">
+          <div class="section-header">
+            <h2>Featured Products</h2>
+            <div class="filter-info">
+              <span id="product-count">Loading...</span>
+            </div>
+          </div>
+
+          <div class="products-grid" id="products-grid">
+            <div class="loading">Loading products...</div>
+          </div>
+
+          <div
+            id="error-message"
+            class="error-message"
+            style="display: none"
+          ></div>
+          <div id="no-results" class="no-results" style="display: none">
+            No products found. Try adjusting your search.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
